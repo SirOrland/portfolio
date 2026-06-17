@@ -121,11 +121,11 @@
 
 <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gray-950">
 	<!-- Particle canvas -->
-	<canvas bind:this={canvas} class="absolute inset-0 w-full h-full pointer-events-none" />
+	<canvas bind:this={canvas} class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
 
 	<!-- Gradient overlays -->
-	<div class="absolute inset-0 bg-gradient-to-br from-blue-950/40 via-transparent to-purple-950/20 pointer-events-none" />
-	<div class="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-gray-950 to-transparent pointer-events-none" />
+	<div class="absolute inset-0 bg-gradient-to-br from-blue-950/40 via-transparent to-purple-950/20 pointer-events-none"></div>
+	<div class="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-gray-950 to-transparent pointer-events-none"></div>
 
 	<!-- Floating decorative blobs -->
 	<div

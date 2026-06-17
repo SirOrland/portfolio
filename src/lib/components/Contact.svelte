@@ -45,29 +45,29 @@
 		{
 			icon: '✉️',
 			label: 'Email',
-			value: 'yourname@email.com',
-			href: 'mailto:yourname@email.com',
+			value: 'oacdeocampo19@gmail.com',
+			href: 'mailto:oacdeocampo19@gmail.com',
 			color: 'from-blue-500 to-cyan-500'
 		},
 		{
 			icon: '🐙',
 			label: 'GitHub',
-			value: 'github.com/username',
-			href: 'https://github.com/username',
+			value: 'github.com/sirOrland',
+			href: 'https://github.com/sirOrland',
 			color: 'from-gray-600 to-gray-500'
 		},
 		{
 			icon: '💼',
 			label: 'LinkedIn',
-			value: 'linkedin.com/in/username',
-			href: 'https://linkedin.com/in/username',
+			value: 'linkedin.com/in/orland-anne-christian-de-ocampo-05859a3bb',
+			href: 'https://linkedin.com/in/orland-anne-christian-de-ocampo-05859a3bb',
 			color: 'from-blue-600 to-blue-500'
 		},
 		{
 			icon: '📘',
 			label: 'Facebook',
-			value: 'facebook.com/username',
-			href: 'https://facebook.com/username',
+			value: 'facebook.com/OrlandAnneChristian19',
+			href: 'https://facebook.com/OrlandAnneChristian19',
 			color: 'from-blue-700 to-blue-600'
 		}
 	];

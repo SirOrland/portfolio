@@ -11,10 +11,10 @@
 	];
 
 	const socials = [
-		{ label: 'GitHub', icon: '🐙', href: 'https://github.com/username' },
-		{ label: 'LinkedIn', icon: '💼', href: 'https://linkedin.com/in/username' },
-		{ label: 'Facebook', icon: '📘', href: 'https://facebook.com/username' },
-		{ label: 'Email', icon: '✉️', href: 'mailto:yourname@email.com' }
+		{ label: 'GitHub', icon: '🐙', href: 'https://github.com/sirOrland' },
+		{ label: 'LinkedIn', icon: '💼', href: 'https://www.linkedin.com/in/orland-anne-christian-de-ocampo-05859a3bb/' },
+		{ label: 'Facebook', icon: '📘', href: 'https://www.facebook.com/OrlandAnneChristian19/' },
+		{ label: 'Email', icon: '✉️', href: 'mailto:oacdeocampo19@email.com' }
 	];
 
 	function scrollTo(id: string) {
@@ -32,7 +32,7 @@
 					<div class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center font-black text-white text-sm shadow-lg">
 						P
 					</div>
-					<span class="font-bold text-white text-lg">Your Name</span>
+					<span class="font-bold text-white text-lg">Orland Anne Christian S. De Ocampo, MSIT</span>
 				</div>
 				<p class="text-gray-500 text-sm leading-relaxed max-w-xs">
 					Web Developer · IT Instructor · Multimedia Designer · System Developer
@@ -75,8 +75,8 @@
 				<h4 class="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Contact</h4>
 				<ul class="space-y-2.5 text-sm text-gray-500">
 					<li>
-						<a href="mailto:yourname@email.com" class="hover:text-blue-400 transition-colors">
-							yourname@email.com
+						<a href="mailto:oacdeocampo19@email.com" class="hover:text-blue-400 transition-colors">
+							oacdeocampo19@email.com
 						</a>
 					</li>
 					<li>Philippines 🇵🇭</li>
@@ -99,11 +99,11 @@
 		<!-- Divider -->
 		<div class="border-t border-white/5 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
 			<p class="text-gray-600 text-xs">
-				© {year} Your Name. All rights reserved.
+				© {year} Orland Anne Christian S. De Ocampo, MSIT. All rights reserved.
 			</p>
 			<p class="text-gray-700 text-xs">
 				Built with <span class="text-blue-500">SvelteKit</span> + <span class="text-blue-500">Tailwind CSS</span> · Deployed on <span class="text-blue-500">Vercel</span>
 			</p>
-		</div>
+		</div>	
 	</div>
 </footer>

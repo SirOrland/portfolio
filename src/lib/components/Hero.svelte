@@ -151,7 +151,7 @@
 
 				<!-- Name -->
 				<h1 class="text-5xl lg:text-7xl font-black text-white leading-tight mb-4 anim-fade-up">
-					Hi, I'm <br /><span class="text-gradient">Your Name</span>
+					Hi, I'm <br /><span class="text-gradient">Orland Anne Christian S. De Ocampo, MSIT</span>
 				</h1>
 
 				<!-- Typing role -->
@@ -233,11 +233,7 @@
 						class="relative w-60 h-60 lg:w-72 lg:h-72 rounded-full flex items-center justify-center shadow-2xl animate-float"
 						style="background: linear-gradient(135deg, #1e40af, #0f4c81, #1e3a8a); ring: 4px solid rgba(59,130,246,0.2)"
 					>
-						<!--
-							Replace with your photo:
-							<img src="/profile.jpg" alt="Your Name" class="w-full h-full object-cover rounded-full" />
-						-->
-						<span class="text-white text-7xl font-black select-none">YN</span>
+						<img src="/profile.jpg" alt="Orland Anne Christian S. De Ocampo, MSIT" class="w-full h-full object-cover rounded-full" />
 					</div>
 
 					<!-- Floating tech badges -->

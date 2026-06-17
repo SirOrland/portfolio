@@ -12,7 +12,7 @@
 </script>
 
 <svelte:head>
-	<title>Your Name — Web Developer & IT Instructor</title>
+	<title>Orland Anne Christian S. De Ocampo, MSIT — Developer • Educator • Multimedia Creator</title>
 </svelte:head>
 
 <Header />
